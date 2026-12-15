@@ -1,0 +1,12 @@
+D:\Степанов Максим Алексеевич 431\Курсовой проект - Степанов М. А\Приложение\bin\Debug\DeliveryStepanov.exe.config
+D:\Степанов Максим Алексеевич 431\Курсовой проект - Степанов М. А\Приложение\bin\Debug\DeliveryStepanov.exe
+D:\Степанов Максим Алексеевич 431\Курсовой проект - Степанов М. А\Приложение\bin\Debug\DeliveryStepanov.pdb
+D:\Степанов Максим Алексеевич 431\Курсовой проект - Степанов М. А\Приложение\obj\Debug\DeliveryStepanov.csproj.AssemblyReference.cache
+D:\Степанов Максим Алексеевич 431\Курсовой проект - Степанов М. А\Приложение\obj\Debug\DeliveryStepanov.LoginForm.resources
+D:\Степанов Максим Алексеевич 431\Курсовой проект - Степанов М. А\Приложение\obj\Debug\DeliveryStepanov.MainForm.resources
+D:\Степанов Максим Алексеевич 431\Курсовой проект - Степанов М. А\Приложение\obj\Debug\DeliveryStepanov.OrderForm.resources
+D:\Степанов Максим Алексеевич 431\Курсовой проект - Степанов М. А\Приложение\obj\Debug\DeliveryStepanov.MenuForm.resources
+D:\Степанов Максим Алексеевич 431\Курсовой проект - Степанов М. А\Приложение\obj\Debug\DeliveryStepanov.csproj.GenerateResource.cache
+D:\Степанов Максим Алексеевич 431\Курсовой проект - Степанов М. А\Приложение\obj\Debug\DeliveryStepanov.csproj.CoreCompileInputs.cache
+D:\Степанов Максим Алексеевич 431\Курсовой проект - Степанов М. А\Приложение\obj\Debug\DeliveryStepanov.exe
+D:\Степанов Максим Алексеевич 431\Курсовой проект - Степанов М. А\Приложение\obj\Debug\DeliveryStepanov.pdb
